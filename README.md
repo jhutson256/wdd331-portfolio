@@ -27,6 +27,7 @@ every push to main.
 - [Resume](./resume.html)
 - [Contact](./contact.html)
 - [Motion](unit-6/motion/index.html)
+- [Scroll Gallery](unit-6/scroll-gallery/index.html)
 - [Reimagined Home](unit-7/reimagined-home/index.html)
 
 ## Bundler
@@ -56,9 +57,9 @@ This site uses the Anton font from Google Fonts. The typography tokens can be fo
 │   ├── components/
 │   │   ├── video-cards.css
 │   │   ├── effects.css
-│   │   ├── contacts.css
+│   │   ├── contact.css
+│   │   ├── icons.css
 │   │   ├── resume.css
-│   │   ├── motion.css
 │   │   └── theme-toggle.css  
 │   ├── layout/
 │   │   └── layout.css
@@ -145,9 +146,14 @@ This site uses the Anton font from Google Fonts. The typography tokens can be fo
 ├── unit-6/
 │   └── motion/
 │       ├── index.html
-│       └── motion.css     
+│       └── motion.css
+│   └── scroll-gallery/
+│       ├── index.html
+│       ├── gallery.css
+│       └── gallery.js       
 ├── unit-7/
 │   └── reimagined-home/
+│       ├── style.css
 │       └── index.html      
 ├── dist/
 │   └── styles.css
