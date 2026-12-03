@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scroll Gallery</title>
+    <link rel="stylesheet" href="./gallery.css">
+    <script src="./gallery.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <h1>Featured Destinations</h1>
+        <p>Explore our curated collection of scenic locations.</p>
+        <a href="#gallery-section" class="anchor-link">Jump to Gallery ↓</a>
+    </header>
+
+    <main>
+        <section class="intro-spacer">
+            <h2>About This Collection</h2>
+            <p>Scroll down or use the link above to jump directly to the horizontal gallery.</p>
+        </section>
+
+        <section id="gallery-section" aria-label="Image Gallery">
+            <div class="gallery-header">
+                <h2>Photo Gallery</h2>
+                <div class="gallery-controls">
+                <button type="button" id="prev-btn" class="gallery-btn" aria-label="Previous slide">
+                    <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <button type="button" id="next-btn" class="gallery-btn" aria-label="Next slide">
+                    <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+                </div>
+            </div>
+
+            <div id="gallery" class="gallery-container" tabindex="0">
+                <article class="card">
+                <img src="https://picsum.photos/seed/alpine/600/400" alt="Alpine Ridge" loading="lazy">
+                <h3>01. Alpine Ridge</h3>
+                <p>Crisp mountain air and panoramic views above the treeline.</p>
+                </article>
+                <article class="card">
+                <img src="https://picsum.photos/seed/coastal/600/400" alt="Coastal Cliffs" loading="lazy">
+                <h3>02. Coastal Cliffs</h3>
+                <p>Dramatic ocean swells meeting ancient basalt formations.</p>
+                </article>
+                <article class="card">
+                <img src="https://picsum.photos/seed/canyon/600/400" alt="Desert Canyon" loading="lazy">
+                <h3>03. Desert Canyon</h3>
+                <p>Sun-baked sandstone walls carved over millennia.</p>
+                </article>
+                <article class="card">
+                <img src="https://picsum.photos/seed/forest/600/400" alt="Misty Forest" loading="lazy">
+                <h3>04. Misty Forest</h3>
+                <p>Towering evergreens shrouded in early morning fog.</p>
+                </article>
+                <article class="card">
+                <img src="https://picsum.photos/seed/glacial/600/400" alt="Glacial Lake" loading="lazy">
+                <h3>05. Glacial Lake</h3>
+                <p>Turquoise waters fed by high-altitude snowmelt.</p>
+                </article>
+                <article class="card">
+                <img src="https://picsum.photos/seed/highland/600/400" alt="Highland Valley" loading="lazy">
+                <h3>06. Highland Valley</h3>
+                <p>Rolling green meadows stretching toward the horizon.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
