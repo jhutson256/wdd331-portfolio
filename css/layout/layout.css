@@ -46,7 +46,6 @@ main {
         margin-top: var(--spacing-md);
         margin-bottom: var(--spacing-md);
         padding: var(--spacing-sm);
-        line-height: var(--spacing-lg);
 
         img {
             width: var(--width-md);

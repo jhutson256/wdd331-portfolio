@@ -9,27 +9,6 @@
     <script src="../../js/theme-preference.js"></script>
 </head>
 <body id="top">
-    <svg class="svg-sprite" aria-hidden="true" style="display: none;">
-        <symbol id="icon-apply" viewBox="0 0 72 72">
-            <image href="./images/clipboard-checklist-byu-royal.svg" width="72" height="72">
-        </symbol>
-        <symbol id="icon-academics" viewBox="0 0 72 72">
-            <image href="./images/graduate-cap-byu-royal.svg" width="72" height="72">
-        </symbol>
-        <symbol id="icon-admissions" viewBox="0 0 72 72">
-            <image href="./images/envelope-money-payroll-byu-royal.svg" width="72" height="72">
-        </symbol>
-        <symbol id="icon-costs" viewBox="0 0 72 72">
-            <image href="./images/calculator-byu-royal.svg" width="72" height="72">
-        </symbol>
-        <symbol id="icon-scholarships" viewBox="0 0 72 72">
-            <image href="./images/levels-money-membership-byu-royal.svg" width="72" height="72">
-        </symbol>
-        <symbol id="icon-campus" viewBox="0 0 82.5 62.7">
-            <image href="./images/spori-byui.svg" width="82.5" height="62.7">
-        </symbol>
-    </svg>
-
     <a id="top-link" href="#main">Skip to main content</a>
     <aside aria-label="Coursework Disclaimer">
         <p id="aside-p">
@@ -95,7 +74,7 @@
 
     <main id="main">
         <section class="hero" aria-labelledby="hero-heading">
-            <div>
+            <div id="hero-grid">
                 <p>Brigham Young University-Idaho</p>
                 <h1 id="hero-heading">Christ-Centered. Student-Focused.</h1>
                 <p>
@@ -113,58 +92,46 @@
             </video>
         </section>
 
-        <nav aria-label="Key visitor pathways">
+        <div aria-label="Key visitor pathways">
             <ul class="visitor-icons">
                 <li>
-                    <a class="icon-links" href="#admissions">
-                        <svg aria-hidden="true" focusable="false">
-                            <use href="#icon-apply"></use>
-                        </svg>
-                        Apply
+                    <a href="#apply">
+                        <img src="./images/clipboard-checklist-byu-royal.svg" alt="">
+                        <span>Apply</span>
                     </a>
                 </li>
                 <li>
-                    <a class="icon-links" href="#academics">
-                        <svg aria-hidden="true" focusable="false">
-                            <use href="#icon-academics"></use>
-                        </svg>
-                        Explore Majors
+                    <a href="#academics">
+                        <img src="./images/graduate-cap-byu-royal.svg" alt="">
+                        <span>Explore Majors</span>
                     </a>
                 </li>
                 <li>
-                    <a class="icon-links" href="#admissions">
-                        <svg aria-hidden="true" focusable="false">
-                            <use href="#icon-admissions"></use>
-                        </svg>
-                        Admissions
+                    <a href="#admissions">
+                        <img src="./images/envelope-money-payroll-byu-royal.svg" alt="">
+                        <span>Admissions</span>
                     </a>
                 </li>
                 <li>
-                    <a class="icon-links" href="#admissions">
-                        <svg aria-hidden="true" focusable="false">
-                            <use href="#icon-costs"></use>
-                        </svg>
-                        Costs &amp; Aid
+                    <a href="#costs">
+                        <img src="./images/calculator-byu-royal.svg" alt="">
+                        <span>Costs &amp; Aid</span>
                     </a>
                 </li>
                 <li>
-                    <a class="icon-links" href="#admissions">
-                        <svg aria-hidden="true" focusable="false">
-                            <use href="#icon-scholarships"></use>
-                        </svg>
-                        Scholarships
+                    <a href="#scholarships">
+                        <img src="./images/levels-money-membership-byu-royal.svg" alt="">
+                        <span>Scholarships</span>
                     </a>
                 </li>
                 <li>
-                    <a class="icon-links" href="#campus-life">
-                        <svg aria-hidden="true" focusable="false">
-                            <use href="#icon-campus"></use>
-                        </svg>
-                        Visit Campus
+                    <a href="#campus">
+                        <img src="./images/spori-byui.svg" alt="">
+                        <span>Visit Campus</span>
                     </a>
                 </li>
             </ul>
-        </nav>
+        </div>
 
         <section id="mission" aria-labelledby="mission-heading">
             <div class="container">

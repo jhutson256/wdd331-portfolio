@@ -12,20 +12,6 @@ h2, h3 {
     line-height: var(--line-height-normal);
 }
 
-.hero {
-    h1, p {
-        color: #ffffff;
-    }
-
-    a {
-        color: var(--color-surface);
-
-        &:hover {
-            color: var(--color-accent);
-        }
-    }
-}
-
 a:hover {
     color: var(--color-surface);
 }
@@ -76,45 +62,60 @@ main {
     max-width: 1200px;
     margin: 0 auto;
 
-    video,
-    div {
+    h1, p {
+        color: #ffffff;
+    }
+
+    a {
+        color: var(--color-surface);
+
+        &:hover {
+            color: var(--color-accent);
+        }
+    }
+
+    #hero-grid {
         grid-area: hero-stack;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        background-color: transparent;
+        justify-self: center;
+        align-self: center;
+        z-index: 1;
+        width: var(--width-lg);
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 0;
         text-align: center;
     }
 
-    div {
-        z-index: 1;
-        width: var(--width-lg);
-        margin: 0;
-        padding: 0;
-        
-    }
-
     video {
+        grid-area: hero-stack;
         width: var(--width-lg);
+        max-width: 100%;
+        height: 100%;
+        object-fit: cover;
+        background-color: transparent;
         margin: 0 auto;
         display: block;
     }
-}
-
-.grid {
-    video {
-        width: 100%;
-        display: block;
+    
+    div {
+        background-color: transparent;
     }
 }
 
 .visitor-icons {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100px, 100%), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
     max-width: 1200px;
+    gap: var(--spacing-sm);
     margin: 0 auto;
 
     li {
+
+        @supports (grid-template-rows: subgrid) {
+            grid-row: span 3;
+            display: grid;
+            grid-template-rows: subgrid;
+        }
 
         a {
             display: flex;
@@ -126,21 +127,15 @@ main {
             background-color: var(--color-bg);
             color: var(--color-surface);
             border: 3px solid var(--color-accent);
-
-            @supports (grid-template-rows: subgrid) {
-                grid-row: span 3;
-                display: grid;
-                grid-template-rows: subgrid;
-            }
         }
 
-        svg {
+        img {
             padding-top: var(--spacing-sm);
-            width: var(--width-md);
+            width: var(--width-sm);
             margin: 0 auto;
 
-            @media screen and (min-width: 1200px) {
-                width: var(--width-sm);
+            @media screen and (min-width: 930px) {
+                width: var(--width-md);
             }
         }
     }
