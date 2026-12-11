@@ -36,7 +36,7 @@ header {
             a {
                 margin-top: auto;
                 background-color: var(--color-bg);
-                color: var(--color-text);
+                color: var(--color-surface);
                 
                 &:hover {
                     background-color: var(--color-accent);

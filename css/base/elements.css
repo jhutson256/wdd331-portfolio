@@ -9,6 +9,7 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-family-heading);
+    color: var(--color-surface);
 }
 
 h1 {
@@ -31,4 +32,8 @@ h4, h5, h6 {
 
 p, a, h3 {
     color: var(--color-text);
+}
+
+a:hover {
+    color: var(--color-accent);
 }

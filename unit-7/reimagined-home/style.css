@@ -1,0 +1,225 @@
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+p, li, a, blockquote, h2, h3, address {
+    color: var(--color-bg);
+}
+
+h2, h3 {
+    line-height: var(--line-height-normal);
+}
+
+.hero {
+    h1, p {
+        color: #ffffff;
+    }
+
+    a {
+        color: var(--color-surface);
+
+        &:hover {
+            color: var(--color-accent);
+        }
+    }
+}
+
+a:hover {
+    color: var(--color-surface);
+}
+
+#top-link, #aside-p {
+    color: var(--color-surface);
+}
+
+#top-link {
+    &:hover {
+        color: var(--color-accent);
+    }
+}
+
+main {
+    a:not(.icon-links, .admissions-link, .campus-link) {
+        background-color: var(--color-bg);
+        color: var(--color-surface);
+        border-radius: var(--radius-lg);
+        padding: var(--spacing-sm);
+
+        &:hover {
+            color: var(--color-accent);
+        }
+
+        @media screen and (min-width: 1200px) {
+            margin: var(--spacing-md);
+        }
+    }
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    img {
+        width: var(--width-md);
+    }
+}
+
+.hero {
+    display: grid;
+    grid-template-areas: "hero-stack";
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    video,
+    div {
+        grid-area: hero-stack;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        background-color: transparent;
+        text-align: center;
+    }
+
+    div {
+        z-index: 1;
+        width: var(--width-lg);
+        margin: 0;
+        padding: 0;
+        
+    }
+
+    video {
+        width: var(--width-lg);
+        margin: 0 auto;
+        display: block;
+    }
+}
+
+.grid {
+    video {
+        width: 100%;
+        display: block;
+    }
+}
+
+.visitor-icons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100px, 100%), 1fr));
+    max-width: 1200px;
+    margin: 0 auto;
+
+    li {
+
+        a {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: var(--spacing-lg);
+            padding: var(--spacing-lg);
+            background-color: var(--color-bg);
+            color: var(--color-surface);
+            border: 3px solid var(--color-accent);
+
+            @supports (grid-template-rows: subgrid) {
+                grid-row: span 3;
+                display: grid;
+                grid-template-rows: subgrid;
+            }
+        }
+
+        svg {
+            padding-top: var(--spacing-sm);
+            width: var(--width-md);
+            margin: 0 auto;
+
+            @media screen and (min-width: 1200px) {
+                width: var(--width-sm);
+            }
+        }
+    }
+}
+
+.gallery-container {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    padding-bottom: 1rem;
+}
+
+.card {
+    flex: 0 0 min(320px, 80vw);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-text);
+    border-radius: 8px;
+    padding: 1.5rem;
+    min-height: 200px;
+
+    video {
+        width: 100%;
+        object-fit: cover;
+        border-radius: 4px;
+        margin-bottom: 1rem;
+        display: block;
+    }
+
+    h3 {
+        margin-top: 0;
+    }
+
+}
+
+#admissions-links, #campus-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+    justify-content: center;
+
+    a {
+        background-color: var(--color-bg);
+        color: var(--color-surface);
+        border-radius: var(--radius-lg);
+        padding: var(--spacing-sm);
+
+        &:hover {
+            color: var(--color-accent);
+        }
+    }
+}
+
+
+
+footer {
+    margin-top: var(--spacing-xl);
+    background-color: var(--color-accent);
+    padding: var(--spacing-lg);
+}
+
+.footer-div {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+
+    section {
+        margin-top: var(--spacing-lg);
+
+        h2 {
+            margin-bottom: var(--spacing-md);
+        }
+
+        li {
+            list-style: none;
+        }
+    }
+}
+
+.footer-disclaimer {
+    margin-top: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}

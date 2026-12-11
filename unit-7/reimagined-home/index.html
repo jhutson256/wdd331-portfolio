@@ -9,39 +9,36 @@
     <script src="../../js/theme-preference.js"></script>
 </head>
 <body id="top">
-    <a href="#main">Skip to main content</a>
+    <svg class="svg-sprite" aria-hidden="true" style="display: none;">
+        <symbol id="icon-apply" viewBox="0 0 72 72">
+            <image href="./images/clipboard-checklist-byu-royal.svg" width="72" height="72">
+        </symbol>
+        <symbol id="icon-academics" viewBox="0 0 72 72">
+            <image href="./images/graduate-cap-byu-royal.svg" width="72" height="72">
+        </symbol>
+        <symbol id="icon-admissions" viewBox="0 0 72 72">
+            <image href="./images/envelope-money-payroll-byu-royal.svg" width="72" height="72">
+        </symbol>
+        <symbol id="icon-costs" viewBox="0 0 72 72">
+            <image href="./images/calculator-byu-royal.svg" width="72" height="72">
+        </symbol>
+        <symbol id="icon-scholarships" viewBox="0 0 72 72">
+            <image href="./images/levels-money-membership-byu-royal.svg" width="72" height="72">
+        </symbol>
+        <symbol id="icon-campus" viewBox="0 0 82.5 62.7">
+            <image href="./images/spori-byui.svg" width="82.5" height="62.7">
+        </symbol>
+    </svg>
+
+    <a id="top-link" href="#main">Skip to main content</a>
     <aside aria-label="Coursework Disclaimer">
-        <p>
+        <p id="aside-p">
             <strong>Unofficial Student Project:</strong> Built for an assignment as a single-page redesign of the public BYU-Idaho homepage. Not an official Brigham Young University-Idaho website.
         </p>
     </aside>
 
     <header>
         <nav aria-label="Utility navigation">
-            <div>
-                <details class="theme-menu">
-                    <summary class="theme-control">
-                        <span class="visually-hidden">Color scheme</span>
-                    </summary>
-                    <div class="theme-extra" role="group" aria-label="Choose color scheme">
-                        <label class="theme-control theme-pick" data-theme-pick="light">
-                            <input name="theme-preference" type="radio" value="light">
-                            <span aria-hidden="true">&#9788;&#65039;</span>
-                            <span class="visually-hidden">Light</span>
-                        </label>
-                        <label class="theme-control theme-pick" data-theme-pick="system">
-                            <input name="theme-preference" type="radio" value="system" checked>
-                            <span aria-hidden="true">&#9881;&#65039;</span>
-                            <span class="visually-hidden">System default</span>
-                        </label>
-                        <label class="theme-control theme-pick" data-theme-pick="dark">
-                            <input name="theme-preference" type="radio" value="dark">
-                            <span aria-hidden="true">&#127766;</span>
-                            <span class="visually-hidden">Dark</span>
-                        </label>
-                    </div>
-                </details>
-            </div>
             <ul>
                 <li><a href="#admissions">Apply</a></li>
                 <li><a href="#next-steps">Request Info</a></li>
@@ -51,8 +48,37 @@
             </ul>
         </nav>
 
-        <div>
-            <a href="#top" aria-label="BYU-Idaho Unofficial Redesign Home">BYU-Idaho</a>
+        <div class="primary-nav">
+            <div class="logo">
+                <a href="#top" aria-label="BYU-Idaho Unofficial Redesign Home">
+                    <img src="./images/byu-idaho-logo-blue-100.png" alt="BYU-Idaho">
+                </a>
+
+                <div>
+                    <details class="theme-menu">
+                        <summary class="theme-control">
+                            <span class="visually-hidden">Color scheme</span>
+                        </summary>
+                        <div class="theme-extra" role="group" aria-label="Choose color scheme">
+                            <label class="theme-control theme-pick" data-theme-pick="light">
+                                <input name="theme-preference" type="radio" value="light">
+                                <span aria-hidden="true">&#9788;&#65039;</span>
+                                <span class="visually-hidden">Light</span>
+                            </label>
+                            <label class="theme-control theme-pick" data-theme-pick="system">
+                                <input name="theme-preference" type="radio" value="system" checked>
+                                <span aria-hidden="true">&#9881;&#65039;</span>
+                                <span class="visually-hidden">System default</span>
+                            </label>
+                            <label class="theme-control theme-pick" data-theme-pick="dark">
+                                <input name="theme-preference" type="radio" value="dark">
+                                <span aria-hidden="true">&#127766;</span>
+                                <span class="visually-hidden">Dark</span>
+                            </label>
+                        </div>
+                    </details>
+                </div>
+            </div>
 
             <nav aria-label="Primary navigation">
                 <ul>
@@ -61,7 +87,7 @@
                     <li><a href="#outcomes">Student Stories</a></li>
                     <li><a href="#campus-life">Campus &amp; Outdoors</a></li>
                     <li><a href="#news">News</a></li>
-                    <li><a class="cta" href="#admissions">Apply</a></li>
+                    <li><a href="#admissions">Apply</a></li>
                 </ul>
             </nav>
         </div>
@@ -76,22 +102,67 @@
                     A teaching-focused university in Rexburg, Idaho dedicated to developing disciples of Jesus Christ who are leaders in their homes, the Church, and their communities.
                 </p>
                 <div>
-                    <a class="btn primary" href="#admissions">Apply Now</a>
-                    <a class="btn secondary" href="#next-steps">Request More Info</a>
+                    <a href="#admissions">Apply Now</a>
+                    <a href="#next-steps">Request More Info</a>
                 </div>
             </div>
 
-            <img src="#" alt="" />
+            <video loop="" muted="" autoplay="" playsinline="" data-poster="null">
+                <source src="./images/261007-mc069-banner-video-v1-1.mp4" type="video/mp4">
+                Your browser does not support the hero video.
+            </video>
         </section>
 
         <nav aria-label="Key visitor pathways">
-            <ul>
-                <li><a href="#admissions">Apply</a></li>
-                <li><a href="#academics">Explore Majors</a></li>
-                <li><a href="#admissions">Admissions</a></li>
-                <li><a href="#next-steps">Costs &amp; Aid</a></li>
-                <li><a href="#next-steps">Scholarships</a></li>
-                <li><a href="#campus-life">Visit Campus</a></li>
+            <ul class="visitor-icons">
+                <li>
+                    <a class="icon-links" href="#admissions">
+                        <svg aria-hidden="true" focusable="false">
+                            <use href="#icon-apply"></use>
+                        </svg>
+                        Apply
+                    </a>
+                </li>
+                <li>
+                    <a class="icon-links" href="#academics">
+                        <svg aria-hidden="true" focusable="false">
+                            <use href="#icon-academics"></use>
+                        </svg>
+                        Explore Majors
+                    </a>
+                </li>
+                <li>
+                    <a class="icon-links" href="#admissions">
+                        <svg aria-hidden="true" focusable="false">
+                            <use href="#icon-admissions"></use>
+                        </svg>
+                        Admissions
+                    </a>
+                </li>
+                <li>
+                    <a class="icon-links" href="#admissions">
+                        <svg aria-hidden="true" focusable="false">
+                            <use href="#icon-costs"></use>
+                        </svg>
+                        Costs &amp; Aid
+                    </a>
+                </li>
+                <li>
+                    <a class="icon-links" href="#admissions">
+                        <svg aria-hidden="true" focusable="false">
+                            <use href="#icon-scholarships"></use>
+                        </svg>
+                        Scholarships
+                    </a>
+                </li>
+                <li>
+                    <a class="icon-links" href="#campus-life">
+                        <svg aria-hidden="true" focusable="false">
+                            <use href="#icon-campus"></use>
+                        </svg>
+                        Visit Campus
+                    </a>
+                </li>
             </ul>
         </nav>
 
@@ -100,16 +171,16 @@
                 <div>
                     <h2 id="mission-heading">Develop Discipleship</h2>
                     <p>
-                        Grow in academic and professional capability alongside faith, integrity, and Christlike attributes in a supportive learning community.
+                        You'll grow not only in academic and professional skills, but also in faith, integrity, and other Christlike attributes.
                     </p>
                     <a href="#next-steps">Explore University Mission</a>
                 </div>
 
                 <figure>
-                    <img src="#" alt="" />
+                    <img src="./images/hugger-mchuggersons.png" alt="Two students smiling as they greet each other.">
                     <figcaption>
                         <blockquote>
-                            “Education at BYU-Idaho unites spiritual growth with practical preparation for life and service.”
+                            "Brigham Young University-Idaho was founded and is supported and guided by The Church of Jesus Christ of Latter-day Saints. Its mission is to develop disciples of Jesus Christ who are leaders in their homes, the Church, and their communities."
                         </blockquote>
                     </figcaption>
                 </figure>
@@ -121,48 +192,68 @@
                 <div>
                     <h2 id="academics-heading">Education Designed to Take You Further</h2>
                     <p>
-                        Small classes, dedicated faculty mentorship, and hands-on projects across more than 100 degrees prepare graduates for meaningful careers and advanced study.
+                        BYU-Idaho provides a rigorous, teaching-focused education, personal mentorship, and hands-on learning to prepare students for careers and graduate school.
                     </p>
-                    <ul>
-                        <li><strong>100+</strong> Bachelor's &amp; Associate Degrees</li>
-                        <li><strong>Hands-On</strong> Applied Labs &amp; Capstone Projects</li>
-                        <li><strong>Mentored</strong> Faculty-Led Teaching Model</li>
-                    </ul>
-                    <a class="btn" href="#next-steps">Explore Academics</a>
+                    <a href="#next-steps">Explore Academics</a>
                 </div>
 
-                <figure>
-                    <img src="#" alt="" />
-                </figure>
+                <img src="./images/finalalumnitemplate.jpg" alt="A BYU-Idaho graduate reflecting on their university experience.">
             </div>
         </section>
 
         <section id="outcomes" aria-labelledby="outcomes-heading">
-            <header>
+            <div class="outcomes-header">
                 <h2 id="outcomes-heading">Hear What Students Are Saying</h2>
                 <p>
-                    93% of graduating students say they would choose BYU-Idaho again. Discover how campus experiences shape faith, learning, and career readiness.
+                    93% of graduating students say they would choose BYU-Idaho again. Hear how BYUI shaped their faith, learning, and future.
                 </p>
-            </header>
+                <section id="gallery-section" aria-label="Video Gallery">
+                    <div id="gallery" class="gallery-container" tabindex="0">
+                        <article class="card">
+                            <video loop="" muted="" autoplay="" playsinline="" data-poster="null">
+                                <source src="./images/251007-danielrubio-v3-1.mp4" type="video/mp4">
+                                Your browser does not support this student story video.
+                            </video>
+                            <h3>Affordable and Life-Changing</h3>
+                            <p>BYU-Idaho is affordable and life-changing. I would honestly pay more for an experience like this.</p>
+                        </article>
+                        
+                        <article class="card">
+                            <video loop="" muted="" autoplay="" playsinline="" data-poster="null">
+                                <source src="./images/260112-christaylor-v1-compressed.mp4" type="video/mp4">
+                                Your browser does not support this student story video.
+                            </video>
+                            <h3>We Build How Things Work</h3>
+                            <p>We don't just study how things work at BYU-Idaho, we build them.</p>
+                        </article>
 
-            <div class="grid">
-                <article>
-                    <img src="#" alt="" />
-                    <h3>We Build How Things Work</h3>
-                    <p>Applied coursework moves theory from textbooks into real engineering, design, and research projects.</p>
-                </article>
+                        <article class="card">
+                            <video loop="" muted="" autoplay="" playsinline="" data-poster="null">
+                                <source src="./images/251007-brittany-v2.mp4" type="video/mp4">
+                                Your browser does not support this student story video.
+                            </video>
+                            <h3>Hands-on Experience</h3>
+                            <p>Hands-on experience in an English class</p>
+                        </article>
 
-                <article>
-                    <img src="#" alt="" />
-                    <h3>Affordable &amp; Life-Changing</h3>
-                    <p>Accessible tuition and targeted scholarships help students complete degrees with strong return on investment.</p>
-                </article>
-
-                <article>
-                    <img src="#" alt="" />
-                    <h3>Mentorship That Opens Doors</h3>
-                    <p>Close faculty advising connects students with internships, competitive graduate programs, and industry careers.</p>
-                </article>
+                        <article class="card">
+                            <video loop="" muted="" autoplay="" playsinline="" data-poster="null">
+                                <source src="./images/250918-emilyjoyner-website-v1-1.mp4" type="video/mp4">
+                                Your browser does not support this student story video.
+                            </video>
+                            <h3>Achieving Dreams</h3>
+                            <p>I'm a world champion pizza maker and BYU-Idaho helped me get there.</p>
+                        </article>
+                        <article class="card">
+                            <video loop="" muted="" autoplay="" playsinline="" data-poster="null">
+                                <source src="./images/251007-mitchell-v3-1.mp4" type="video/mp4">
+                                Your browser does not support this student story video.
+                            </video>
+                            <h3>Opened Doors</h3>
+                            <p>Coming to BYU-Idaho has opened doors for me that wouldn't have been opened anywhere else.</p>
+                        </article>
+                    </div>
+                </section>
             </div>
         </section>
 
@@ -171,17 +262,17 @@
                 <div>
                     <h2 id="campus-heading">Find Your Fun</h2>
                     <p>
-                        With thousands of student-led activities, intramurals, service projects, and devotionals each year, BYU-Idaho is large enough to meet new people daily and small enough to build lifelong friendships.
+                        With all there is to do on campus, BYU-Idaho is big enough to meet new people every day, but small enough to make lifelong friendships. 
                     </p>
-                    <div>
-                        <a class="btn primary" href="#next-steps">Life on Campus</a>
-                        <a href="#next-steps">Housing</a>
-                        <a href="#next-steps">Get Involved</a>
+                    <div id="campus-links">
+                        <a class="campus-link" href="#next-steps">Life on Campus</a>
+                        <a class="campus-link" href="#next-steps">Housing</a>
+                        <a class="campus-link" href="#next-steps">Get Involved</a>
                     </div>
                 </div>
 
                 <figure>
-                    <img src="#" alt="" />
+                    <img src="./images/230909-inight-397.png" alt="Students gather for an evening campus activity.">
                 </figure>
             </div>
 
@@ -189,43 +280,38 @@
                 <div>
                     <h3>Explore Idaho's Epic Landscape</h3>
                     <p>
-                        Located near Yellowstone, the Tetons, and the Snake River Plain, Rexburg puts hiking, climbing, kayaking, and winter recreation minutes from campus.
+                        From rock climbing and kayaking to hiking and whitewater rafting, enjoy the very best outdoor recreation that Southeast Idaho has to offer.
                     </p>
-                    <a class="btn secondary" href="#next-steps">Explore Southeast Idaho</a>
+                    <a href="#next-steps">Explore Southeast Idaho</a>
                 </div>
 
                 <figure>
-                    <img src="#" alt="" />
+                    <img src="./images/190710-mountainbiking-04.jpg" alt="Students mountain biking through Eastern Idaho.">
                 </figure>
             </div>
         </section>
 
         <section id="news" aria-labelledby="news-heading">
-            <header>
+            <div class="grid">
                 <h2 id="news-heading">News at BYU-Idaho</h2>
                 <a href="#next-steps">Visit Newsroom</a>
-            </header>
 
-            <div class="grid">
                 <article>
-                    <img src="#" alt="" />
-                    <p><time datetime="2026-11-18">November 18, 2026</time> · Campus Events</p>
-                    <h3>Spring Concert Series Announced for the BYU-Idaho Center</h3>
-                    <p>Live performances and campus-wide gatherings headline the upcoming spring calendar in Rexburg.</p>
+                    <p><time datetime="2026-11-13">November 13, 2026</time></p>
+                    <img src="./images/moline-35.jpg" alt="BYU-Idaho students participating in a campus event.">
+                    <p>The trio behind “Bless The Broken Road,” “What Hurts the Most,” and “Life Is a Highway” will perform at the BYU-Idaho Center on Saturday, March 20, 2027.</p>
                 </article>
 
                 <article>
-                    <img src="#" alt="" />
-                    <p><time datetime="2026-11-13">November 13, 2026</time> · Career-Ready</p>
-                    <h3>Faculty Guidance Opens Doors to Prestigious Graduate Programs</h3>
-                    <p>Individualized mentoring helps students prepare competitive portfolios for top national business schools.</p>
+                    <p><time datetime="2026-11-13">November 13, 2026</time></p>
+                    <h3>A Professor's Guidance Opened the Door to Prestigious Graduate Program</h3>
+                    <p> Learn how individualized faculty mentorship helped Brian Ellis recognize and pursue an opportunity for admission to the University of Chicago Booth's prestigious graduate business program that he hadn't previously considered.</p>
                 </article>
 
                 <article>
-                    <img src="#" alt="" />
-                    <p><time datetime="2026-11-13">November 13, 2026</time> · Career-Ready</p>
-                    <h3>BYU-Idaho Alumni Contribute to Lunar Aerospace Missions</h3>
-                    <p>Hands-on team engineering projects equip graduates for technical careers in aerospace.</p>
+                    <p><time datetime="2026-11-13">November 13, 2026</time></p>
+                    <h3>BYU-Idaho Graduate Helps Land Spacecraft on the Moon</h3>
+                    <p>BYUI graduate credits small classes, personal faculty mentoring, and hands-on group projects with helping him develop the skills and confidence to pursue an engineering career with top aerospace companies.</p>
                 </article>
             </div>
         </section>
@@ -233,20 +319,21 @@
         <section id="admissions" aria-labelledby="cta-heading">
             <div id="next-steps">
                 <div>
-                    <h2 id="cta-heading">What's Next</h2>
+                    <h2>What's Next</h2>
                     <p>Start your free application, request program details, or plan a campus visit in Rexburg.</p>
                 </div>
-                <div>
-                    <a class="btn primary" href="#top">Apply for Free</a>
-                    <a class="btn secondary" href="#top">Request More Info</a>
-                    <a class="btn outline" href="#top">Explore Campus</a>
+                <div id="admissions-links">
+                    <a class="admissions-link" href="#top">Apply for Free</a>
+                    <a class="admissions-link" href="#top">Request More Info</a>
+                    <a class="admissions-link" href="#top">Explore Campus</a>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <div>
+        <img src="./images/byu-i-footer-logo.svg" alt="BYU-Idaho" />
+        <div class="footer-div">
             <section aria-labelledby="footer-contact">
                 <h2 id="footer-contact">Welcome Center</h2>
                 <address>
@@ -254,8 +341,8 @@
                     Rexburg, ID 83460
                 </address>
                 <ul>
-                    <li><a href="tel:+12084961411">Call or Text 208-496-1411</a></li>
-                    <li><a href="mailto:ask@byui.edu">ask@byui.edu</a></li>
+                    <li><a href="#">Call or Text 208-496-1411</a></li>
+                    <li><a href="#">ask@byui.edu</a></li>
                 </ul>
             </section>
 
@@ -292,7 +379,7 @@
             </section>
         </div>
 
-        <div>
+        <div class="footer-disclaimer">
             <p>
                 <strong>Student Coursework Notice:</strong> Not affiliated with or endorsed by Brigham Young University-Idaho.
             </p>
