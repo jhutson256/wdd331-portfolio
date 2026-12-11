@@ -2,16 +2,16 @@
     color-scheme: light;
 
     /* ---- Seeds ---- */
-    --seed-bg: #f4f6f8;
-    --seed-surface: #ffffff;
-    --seed-text: #1e293b;
+    --seed-bg: #ffffff;
+    --seed-surface: #000000;
+    --seed-text: #ffffff;
     --seed-text-muted: #64748b;
-    --seed-accent: oklch(0.55 0.2 220);  /* CHANGE THIS: Choose your own hue */
+    --seed-accent: #006EB6;
     --seed-accent-hover: color-mix(in oklch, var(--seed-accent) 80%, black);
     --seed-link: var(--seed-accent);
     --seed-link-hover: var(--seed-accent-hover);
-    --seed-border: #e2e8f0;
-    --seed-border-strong: #cbd5e1;
+    --seed-border: #A0D4ED;
+    --seed-border-strong: #4F9ACF;
 }
 
 :root {
@@ -41,10 +41,10 @@ html:has(input[name='theme-preference'][value='dark']:checked) {
 html {
     /* ---- Semantic tokens ---- */
     --color-bg: light-dark(var(--seed-bg), oklch(0.18 0.02 260));
-    --color-surface: light-dark(var(--seed-surface), oklch(0.22 0.03 260));
-    --color-text: light-dark(var(--seed-text), oklch(0.88 0.02 260));
+    --color-surface: light-dark(var(--seed-surface), #ffffff);
+    --color-text: light-dark(var(--seed-text), #000000);
     --color-text-muted: light-dark(var(--seed-text-muted), oklch(0.68 0.03 250));
-    --color-accent: light-dark(var(--seed-accent), oklch(0.62 0.15 240));
+    --color-accent: light-dark(var(--seed-accent), #A0D4ED);
     --color-border: light-dark(var(--seed-border), oklch(0.32 0.02 260));
 
     /* Tint the native checkboxes, radios, and range sliders */

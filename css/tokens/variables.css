@@ -1,7 +1,7 @@
 :root {
     /* Typography */
-    --font-family-heading: 'Anton', Georgia, serif;
-    --font-family-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-family-heading: 'acumin-pro', Arial, sans-serif;
+    --font-family-body: 'acumin-pro', Arial, sans-serif;
 
     --font-size-sm: 1rem;
     --font-size-md: 1.25rem;
@@ -16,7 +16,7 @@
     --font-size-heading-lg: var(--font-size-xl);
     --font-size-display: var(--font-size-2xl);
 
-    --line-height-normal: 1.6;
+    --line-height-normal: 1.3;
 
     /* Spacing */
     --spacing-xs: 4px;
@@ -41,6 +41,8 @@
     --outline-width: 2px;
 
     /* Element Width */
+    --width-xxs: 7%;
+    --width-xs: 15%;
     --width-sm: 30%;
     --width-md: 75%;
     --width-lg: 100%;

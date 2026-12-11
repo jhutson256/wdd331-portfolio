@@ -11,7 +11,7 @@
 
         &:hover {
             background-color: var(--color-bg);
-            color: var(--color-text);
+            color: var(--color-surface);
         }
     }
 }
@@ -20,6 +20,7 @@
     max-width: var(--width-md);
     padding: var(--spacing-lg);
     margin: 0 auto;
+    color: var(--color-surface);
 
     h1 {
         margin-bottom: var(--spacing-lg);
@@ -72,7 +73,7 @@
 .submit-btn {
     margin: 0 auto;
     padding: var(--spacing-md);
-    background-color: var(--color-text);
+    background-color: var(--color-surface);
     color: var(--color-bg);
     border: none;
     border-radius: var(--radius-md);
